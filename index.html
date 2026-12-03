@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>دار عليا | عبايات فخامة وأناقة</title>
+<meta name="description" content="دار عليا للعبايات: تشكيلة منتقاة من العبايات المحتشمة بتفاصيل وألوان وخامات متنوعة، والطلب مباشرة عبر واتساب.">
+<meta property="og:title" content="دار عليا | عبايات فخامة وأناقة">
+<meta property="og:description" content="تشكيلة منتقاة من العبايات المحتشمة، اطلبي مباشرة عبر واتساب.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#121110">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE young, confident, still a serious fashion label: big type, pill buttons, motion that feels like fabric
+   IDEA a fashion campaign in motion: drapes that sway, a gold thread that draws itself, a running ticker like a runway banner
+   PICTURE full-bleed black hero with a real abaya photo in a gold-edged arch, slow zoom, a floating product chip and a spinning seal
+   COLOUR Alya black #121110 and ivory #F5F0E8 lead, gold #E2C27A on black only, bronze #7A5F1E on ivory, stone and mocha in tiles
+   TYPE Aref Ruqaa for titles, logo and ticker; IBM Plex Sans Arabic for text and prices
+   LAYOUT laptop: hero scene full width, title in its right corner, figure on the left; phone: title, figure, buttons; grids drop to two columns */
+:root{color-scheme:light;--blk:#121110;--ivo:#F5F0E8;--gold:#E2C27A;--stone:#DDD3C4;--mocha:#4B4038;--bron:#7A5F1E;--soft:#6a5f55;--line:#d8cebf;--ease:cubic-bezier(.2,.8,.2,1)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--ivo);color:var(--blk);font:16px/1.6 "IBM Plex Sans Arabic",Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3,.d{font-family:"Aref Ruqaa","IBM Plex Sans Arabic",serif;line-height:1.35;text-wrap:balance;margin:0}
+h2{font-size:clamp(34px,4.8vw,60px);font-weight:700}
+a{color:inherit}
+button{font:inherit;cursor:pointer;color:inherit}
+svg{max-width:100%}
+.band{padding-block:clamp(48px,7vw,110px);padding-inline:max(4vw,16px)}
+.wrap{max-width:1320px;margin:0 auto}
+.dark{background:var(--blk);color:var(--ivo)}
+:focus-visible{outline:2px solid var(--bron);outline-offset:3px}
+.dark :focus-visible,header :focus-visible{outline-color:var(--gold)}
+
+/* ticker */
+.tick{background:var(--blk);color:var(--gold);overflow:hidden;white-space:nowrap;font:400 16px/1.4 "Aref Ruqaa",serif;padding:11px 0;direction:ltr}
+.tick .tr{display:inline-flex;animation:run 28s linear infinite}
+.tick span{padding:0 22px;direction:rtl}
+.tick span::after{content:"✦";margin-right:44px;font-size:10px;opacity:.7}
+@keyframes run{to{transform:translateX(-50%)}}
+
+/* header */
+header{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--ivo) 88%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);transition:box-shadow .3s}
+header.sc{box-shadow:0 1px 0 var(--line)}
+.hd{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:16px;padding:10px max(4vw,16px);max-width:1400px;margin:0 auto}
+nav ul{list-style:none;display:flex;flex-wrap:wrap;gap:2px 6px;margin:0;padding:0}
+nav a{display:inline-block;text-decoration:none;padding:10px 12px;border-radius:30px;font-size:15px;transition:background .25s}
+nav a:hover{background:var(--stone)}
+.logo{text-decoration:none;text-align:center;line-height:1}
+.logo b{font:700 30px/1.2 "Aref Ruqaa",serif;display:block}
+.logo small{font-size:11px;color:var(--soft)}
+.icons{display:flex;gap:4px;justify-content:flex-end}
+.ib{position:relative;width:44px;height:44px;border:0;background:none;display:grid;place-items:center;border-radius:50%;transition:background .25s,transform .25s var(--ease)}
+.ib:hover{background:var(--stone)}
+.ib svg{width:22px;height:22px}
+.cnt{position:absolute;top:3px;left:3px;background:var(--blk);color:var(--gold);font:600 11px/18px "IBM Plex Sans Arabic";min-width:18px;height:18px;border-radius:9px;text-align:center}
+.bump{animation:bump .5s var(--ease)}
+@keyframes bump{40%{transform:scale(1.35)}}
+.burger{display:none}
+
+/* hero */
+.hero{position:relative;background:radial-gradient(120% 90% at 25% 30%,#2b241f 0%,var(--blk) 60%);color:var(--ivo);overflow:hidden;min-height:min(88svh,780px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:end;padding-inline:max(4vw,16px)}
+.hcopy{padding-block:clamp(40px,8vw,100px);position:relative;z-index:2}
+.hero h1{font-size:clamp(48px,7.6vw,108px);font-weight:700;line-height:1.3;color:var(--ivo)}
+.hero h1 em{font-style:normal;color:var(--gold);font-weight:400;display:block}
+.hero h1 .w{display:inline-block;animation:rise 1s var(--ease) both}
+@keyframes rise{from{opacity:0;transform:translateY(50px)}}
+.hero p{color:#d6ccbd;font-size:18px;max-width:30em;margin:22px 0 30px;animation:rise 1s .5s var(--ease) both}
+.btns{display:flex;flex-wrap:wrap;gap:12px;animation:rise 1s .65s var(--ease) both}
+.btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 28px;border-radius:40px;border:1.5px solid currentColor;text-decoration:none;font-weight:600;background:none;isolation:isolate;transition:color .35s}
+.btn::before{content:"";position:absolute;inset:0;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .45s var(--ease);z-index:-1}
+.btn:hover::before{transform:scaleX(1)}
+.btn .ar{transition:transform .35s var(--ease)}
+.btn:hover .ar{transform:translateX(-5px)}
+.hero .btn{color:var(--gold)}
+.hero .btn:hover{color:var(--blk)}
+.btn.solid{background:var(--gold);color:var(--blk);border-color:var(--gold)}
+.btn.solid::before{background:var(--ivo)}
+.hero .btn.solid:hover{color:var(--blk)}
+.lt .btn{color:var(--blk)}
+.lt .btn:hover{color:var(--ivo)}
+.lt .btn.solid{background:var(--blk);color:var(--ivo);border-color:var(--blk)}
+.lt .btn.solid::before{background:var(--bron)}
+.hfig{position:relative;height:100%;min-height:520px;align-self:stretch}
+.harch{position:absolute;bottom:0;left:50%;width:min(80%,450px);height:90%;transform:translateX(-50%);border-radius:999px 999px 0 0;overflow:hidden;outline:1px solid rgba(226,194,122,.55);outline-offset:10px;animation:rise 1.2s .2s var(--ease) both}
+.harch img,.harch video{width:100%;height:100%;object-fit:cover;display:block;scale:1.06;translate:0 var(--py,0px);animation:kb 16s ease-in-out infinite alternate}
+@keyframes kb{to{scale:1.16}}
+.hcap{position:absolute;bottom:26px;left:max(2%,8px);z-index:3;display:flex;align-items:center;gap:12px;background:rgba(245,240,232,.94);color:var(--blk);border:0;border-radius:40px;padding:8px 18px 8px 8px;text-align:right;animation:float 5s ease-in-out infinite;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.hcap img{width:44px;height:44px;border-radius:50%;object-fit:cover}
+.hcap small{display:block;color:var(--soft);font-size:12px}
+.hcap b{font-size:14px}
+@keyframes float{50%{transform:translateY(-8px)}}
+.sway{transform-origin:50% 20%;animation:sway 6s ease-in-out infinite}
+@keyframes sway{50%{transform:skewX(-1.6deg) rotate(.4deg)}}
+.thread{stroke-dasharray:900;stroke-dashoffset:900;animation:draw 3.2s 0.6s var(--ease) forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.seal{position:absolute;top:12%;right:4%;width:clamp(100px,12vw,150px);animation:spin 18s linear infinite;z-index:3}
+@keyframes spin{to{transform:rotate(360deg)}}
+.seal text{font:400 13.4px "Aref Ruqaa",serif;fill:var(--gold);letter-spacing:.06em}
+.scroll-cue{position:absolute;bottom:22px;right:max(4vw,16px);font-size:13px;color:#a89c8a;display:flex;align-items:center;gap:10px;z-index:2}
+.scroll-cue i{width:1px;height:40px;background:linear-gradient(var(--gold),transparent);animation:cue 1.8s ease-in-out infinite;transform-origin:top}
+@keyframes cue{0%{transform:scaleY(0)}60%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
+
+/* reveal */
+.js .rv{opacity:0;transform:translateY(40px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.js .rv.in{opacity:1;transform:none}
+
+/* section head */
+.sh{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:18px;margin-bottom:28px}
+.sh p{margin:8px 0 0;color:var(--soft);max-width:34em}
+.arrows{display:flex;gap:8px}
+.arrows button{width:52px;height:52px;border-radius:50%;border:1.5px solid var(--blk);background:none;display:grid;place-items:center;transition:background .3s,color .3s}
+.arrows button:hover{background:var(--blk);color:var(--ivo)}
+
+/* product cards */
+.rail{display:flex;gap:clamp(12px,1.6vw,22px);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:16px;scrollbar-width:thin;scrollbar-color:var(--bron) transparent}
+.rail .card{flex:0 0 clamp(220px,24vw,320px);scroll-snap-align:start}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:34px clamp(12px,1.6vw,22px)}
+.card{position:relative}
+.ph{position:relative;aspect-ratio:3/4;border-radius:22px;overflow:hidden;background:var(--tone,#e3dacb);display:block;width:100%;border:0;padding:0}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease)}
+.card:hover .ph img{transform:scale(1.06)}
+.tag{position:absolute;top:14px;right:14px;background:var(--blk);color:var(--gold);font:600 12px "IBM Plex Sans Arabic";padding:6px 12px;border-radius:20px;z-index:2}
+.card.so .ph img{filter:grayscale(.9);opacity:.7}
+.tag.sold{background:var(--ivo);color:var(--blk);border:1px solid var(--blk)}
+.card.so .qa{background:var(--stone);color:var(--blk)}
+.soldnote{background:var(--stone);border-radius:14px;padding:12px 16px;font-weight:600;margin:6px 0 16px}
+.heart{position:absolute;top:10px;left:10px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(245,240,232,.85);display:grid;place-items:center;z-index:2;transition:transform .3s var(--ease)}
+.heart:hover{transform:scale(1.1)}
+.heart svg{width:20px;height:20px}
+.heart[aria-pressed=true] svg{fill:var(--blk)}
+.heart[aria-pressed=true]{animation:bump .45s var(--ease)}
+.qa{position:absolute;inset:auto 12px 12px 12px;min-height:48px;border:0;border-radius:30px;background:var(--blk);color:var(--ivo);font-weight:600;transform:translateY(140%);transition:transform .45s var(--ease);z-index:2}
+.card:hover .qa,.qa:focus-visible{transform:none}
+.meta{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-top:14px}
+.meta h3{font:600 16px/1.4 "IBM Plex Sans Arabic"}
+.price{font:600 17px "IBM Plex Sans Arabic";white-space:nowrap}
+.sw{display:flex;gap:6px;margin-top:8px}
+.sw i{width:14px;height:14px;border-radius:50%;border:1px solid rgba(0,0,0,.2)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;padding:0 20px;border-radius:30px;border:1.5px solid var(--line);background:none;font-size:15px;transition:all .3s var(--ease)}
+.chip:hover{border-color:var(--blk)}
+.chip[aria-pressed=true]{background:var(--blk);color:var(--ivo);border-color:var(--blk)}
+select{font:inherit;font-size:16px;min-height:44px;padding:0 16px;border-radius:30px;border:1.5px solid var(--line);background:var(--ivo);color:var(--blk)}
+.fade{animation:fin .6s var(--ease) both}
+@keyframes fin{from{opacity:0;transform:translateY(20px)}}
+.empty{grid-column:1/-1;text-align:center;color:var(--soft);padding:40px}
+.note{font-size:13px;color:var(--soft);margin-top:26px}
+
+/* editorial tiles */
+.ed{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(12px,1.6vw,22px)}
+.tile{position:relative;border-radius:28px;overflow:hidden;min-height:clamp(380px,46vw,600px);text-decoration:none;color:var(--ivo);display:flex;align-items:flex-end;padding:clamp(20px,3vw,40px);background:var(--tbg);border:0;text-align:right}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.tile:hover img{transform:scale(1.05)}
+.tile::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,17,16,0) 40%,rgba(18,17,16,.82))}
+.tile .tx{position:relative;z-index:2;text-shadow:0 2px 14px rgba(0,0,0,.35)}
+.tile h3{font-size:clamp(34px,4vw,56px);font-weight:700}
+.tile span{display:inline-flex;gap:8px;margin-top:12px;font-weight:600;border-bottom:1.5px solid currentColor;padding-bottom:3px}
+.tile.ivo{color:var(--blk)}
+.ed2{display:grid;gap:clamp(12px,1.6vw,22px);grid-template-rows:1fr 1fr}
+.ed2 .tile{min-height:0}
+
+/* big statement */
+.stmt{font:700 clamp(36px,6vw,86px)/1.35 "Aref Ruqaa",serif;max-width:16em}
+.stmt .o{color:transparent;-webkit-text-stroke:1.5px var(--gold)}
+.vals{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:clamp(40px,5vw,70px);border-top:1px solid #2f2b27;padding-top:30px}
+.vals h3{font-size:24px;color:var(--gold);margin-bottom:8px;font-weight:700}
+.vals p{margin:0;color:#cfc5b6;font-size:15px}
+
+/* community */
+.comm{background:var(--gold);color:var(--blk);border-radius:32px;padding:clamp(28px,5vw,64px);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:34px;align-items:center;position:relative;overflow:hidden}
+.comm h2{font-size:clamp(30px,4vw,52px)}
+.comm ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.comm li{background:rgba(18,17,16,.08);border-radius:16px;padding:14px 18px;font-weight:500;transition:transform .35s var(--ease),background .35s}
+.comm li:hover{transform:translateX(-8px);background:rgba(18,17,16,.14)}
+.comm .btn{color:var(--blk)}
+.comm .btn:hover{color:var(--gold)}
+.comm .btn.solid{background:var(--blk);color:var(--gold);border-color:var(--blk)}
+.comm .btn.solid::before{background:var(--mocha)}
+
+/* steps + sizes */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.step{background:#fff8ee;border:1px solid var(--line);border-radius:22px;padding:24px;transition:transform .4s var(--ease),background .4s}
+.step:hover{transform:translateY(-6px);background:var(--stone)}
+.step b{font:700 46px "Aref Ruqaa",serif;color:var(--bron);display:block;line-height:1}
+.step h3{font-size:23px;margin:14px 0 6px;font-weight:700}
+.step p{margin:0;color:var(--soft);font-size:15px}
+.sz{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:40px;align-items:start;margin-top:clamp(50px,6vw,90px)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{padding:14px 10px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th{font-weight:600;color:var(--mocha)}
+tbody tr{transition:background .25s}
+tbody tr:hover{background:var(--stone)}
+
+/* footer */
+footer{background:var(--blk);color:#cfc5b6}
+.big{font:700 clamp(64px,15vw,220px)/1.2 "Aref Ruqaa",serif;color:var(--gold);margin:0 0 40px}
+.ft{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:30px}
+.ft h3{color:var(--ivo);font-size:16px;margin-bottom:12px;font-weight:600}
+.ft ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.ft a{text-decoration:none;transition:color .25s}
+.ft a:hover{color:var(--gold)}
+.copy{border-top:1px solid #2a2724;margin-top:40px;padding-top:18px;font-size:13px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+
+/* reels */
+.reels{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:16px;scrollbar-width:thin;scrollbar-color:var(--gold) transparent}
+.reel{position:relative;flex:0 0 clamp(190px,19vw,250px);aspect-ratio:9/16;border-radius:22px;overflow:hidden;border:0;padding:0;background:#22201d;scroll-snap-align:start;color:var(--ivo);text-align:right;transition:transform .45s var(--ease)}
+.reel:hover{transform:translateY(-6px)}
+.reel video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.reel::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,17,16,0) 55%,rgba(18,17,16,.85))}
+.reel .cap{position:absolute;inset:auto 14px 14px 14px;z-index:2;font-size:14px;font-weight:500;line-height:1.4}
+.reel .pl{position:absolute;top:12px;left:12px;z-index:2;width:36px;height:36px;border-radius:50%;background:rgba(245,240,232,.9);color:var(--blk);display:grid;place-items:center;font-size:13px}
+.reels-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:18px;margin-bottom:28px}
+.reels-head p{margin:8px 0 0;color:#cfc5b6}
+.reels-head .arrows button{border-color:var(--gold);color:var(--gold)}
+.reels-head .arrows button:hover{background:var(--gold);color:var(--blk)}
+.vd{width:min(440px,calc(100% - 24px));background:var(--blk);color:var(--ivo)}
+.vd video{display:block;width:100%;max-height:calc(100svh - 170px);background:#000;object-fit:contain}
+.vd .vb{padding:14px 18px 18px;display:grid;gap:10px}
+.vd .vb b{font-size:16px}
+.vd .btn{justify-content:center;color:var(--gold)}
+.vd .btn:hover{color:var(--blk)}
+.vd .x{color:var(--ivo);background:rgba(18,17,16,.6)}
+/* overlays */
+.scrim{position:fixed;inset:0;background:rgba(18,17,16,.5);z-index:40;opacity:0;pointer-events:none;transition:opacity .35s}
+.scrim.on{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;bottom:0;left:0;width:min(440px,100%);background:var(--ivo);z-index:50;transform:translateX(-105%);transition:transform .5s var(--ease);display:flex;flex-direction:column;border-radius:0 24px 24px 0}
+.drawer.on{transform:none}
+.dh{display:flex;align-items:center;justify-content:space-between;padding:18px 22px;border-bottom:1px solid var(--line)}
+.dh h2{font-size:26px}
+.db{flex:1;overflow:auto;padding:8px 22px}
+.li{display:grid;grid-template-columns:76px minmax(0,1fr) auto;gap:14px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line);animation:fin .4s var(--ease) both}
+.li .ph{border-radius:14px}
+.li small{color:var(--soft);display:block;font-size:13px}
+.qty{display:inline-flex;align-items:center;gap:6px;margin-top:6px;border:1px solid var(--line);border-radius:20px;padding:2px}
+.qty button{width:32px;height:32px;border:0;background:none;border-radius:50%}
+.qty button:hover{background:var(--stone)}
+.rm{border:0;background:none;color:var(--soft);text-decoration:underline;font-size:13px;min-height:32px}
+.df{padding:18px 22px;border-top:1px solid var(--line);display:grid;gap:10px}
+.tot{display:flex;justify-content:space-between;font:600 20px "IBM Plex Sans Arabic"}
+.df .btn{justify-content:center;width:100%}
+.df small{color:var(--soft);font-size:13px}
+dialog{border:0;padding:0;background:var(--ivo);color:var(--blk);width:min(900px,calc(100% - 24px));max-height:calc(100% - 24px);border-radius:28px}
+dialog[open]{animation:pop .45s var(--ease)}
+@keyframes pop{from{opacity:0;transform:translateY(30px) scale(.97)}}
+dialog::backdrop{background:rgba(18,17,16,.55);backdrop-filter:blur(4px)}
+.qv{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px;padding:28px}
+.qv h2{font-size:32px}
+.opt{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 20px}
+.opt button{min-width:52px;min-height:44px;border:1.5px solid var(--line);background:none;border-radius:30px;padding:0 14px;transition:all .25s}
+.opt button[aria-pressed=true]{background:var(--blk);color:var(--ivo);border-color:var(--blk)}
+.x{position:absolute;top:10px;left:10px;z-index:3}
+.srch{padding:28px}
+.srch input{width:100%;font-size:20px;padding:16px 22px;border:1.5px solid var(--line);border-radius:40px;background:#fff;color:var(--blk)}
+.res{display:grid;margin-top:14px}
+.res button{text-align:right;background:none;border:0;border-bottom:1px solid var(--line);padding:14px 6px;display:flex;justify-content:space-between;gap:10px;transition:padding .25s}
+.res button:hover{padding-right:14px}
+.toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,140px);background:var(--blk);color:var(--gold);padding:14px 24px;border-radius:30px;z-index:60;transition:transform .45s var(--ease);font-size:15px}
+.toast.on{transform:translate(-50%,0)}
+
+@media(max-width:1000px){
+.hd{grid-template-columns:auto 1fr auto}
+.logo{text-align:right}
+nav{display:none;position:absolute;top:100%;right:0;left:0;background:var(--ivo);padding:10px 16px 20px;border-bottom:1px solid var(--line)}
+nav.open{display:block;animation:fin .35s var(--ease)}
+nav ul{flex-direction:column}
+nav a{font:700 24px "Aref Ruqaa",serif;padding:10px 12px}
+.burger{display:grid}
+.grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.ft{grid-template-columns:1fr 1fr}
+.vals,.steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:760px){
+.hero{grid-template-columns:minmax(0,1fr);min-height:0}
+.hfig{min-height:380px;order:2}
+.hcopy{padding-bottom:10px}
+.scroll-cue{display:none}
+.ed,.comm,.sz,.qv{grid-template-columns:minmax(0,1fr)}
+.ed2{grid-template-rows:none}
+.ed2 .tile{min-height:300px}
+.grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.qa{transform:none;min-height:40px;font-size:14px}
+.qv .ph{max-width:280px;margin-inline:auto}
+}
+@media(max-width:460px){.vals,.steps,.ft{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .rv{opacity:1;transform:none}.thread{stroke-dashoffset:0}}
+</style>
+</head>
+<body>
+<div class="tick" aria-hidden="true"><div class="tr" id="tick"></div></div>
+<header id="hdr">
+ <div class="hd">
+  <div style="display:flex;align-items:center;gap:4px">
+   <button class="ib burger" id="burger" aria-label="القائمة" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 8h16M4 16h16"/></svg></button>
+   <nav id="nav" aria-label="القائمة الرئيسية"><ul>
+    <li><a href="#new">وصل حديثاً</a></li>
+    <li><a href="#reels">فيديوهات</a></li>
+    <li><a href="#shop" data-f="all">العبايات</a></li>
+    <li><a href="#shop" data-f="occasion">مناسبات</a></li>
+    <li><a href="#community">مجتمعنا</a></li>
+    <li><a href="#how">الطلب والمقاسات</a></li>
+   </ul></nav>
+  </div>
+  <a class="logo" href="#top"><b>دار عليا</b><small>عبايات فخامة وأناقة</small></a>
+  <div class="icons">
+   <button class="ib" id="openSearch" aria-label="بحث"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.3-4.3"/></svg></button>
+   <button class="ib" id="openWish" aria-label="المفضلة"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 20s-7.5-4.6-7.5-10A4.2 4.2 0 0 1 12 7.6 4.2 4.2 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10z"/></svg><span class="cnt" id="wc" hidden>0</span></button>
+   <button class="ib" id="openCart" aria-label="السلة"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><span class="cnt" id="cc" hidden>0</span></button>
+  </div>
+ </div>
+</header>
+
+<main id="top">
+<section class="hero">
+ <div class="hcopy">
+  <h1><span class="w">عباية</span> <span class="w" style="animation-delay:.12s">تشبهك</span><em class="w" style="animation-delay:.26s;display:block">فخامة وأناقة</em></h1>
+  <p>تشكيلة منتقاة من العبايات المحتشمة بتفاصيل وألوان وخامات متنوعة. اختاري، وأرسلي طلبك على واتساب بضغطة.</p>
+  <div class="btns"><a class="btn solid" href="#new">تسوّقي الجديد <span class="ar">←</span></a><a class="btn" href="#community">انضمي للمجتمع</a></div>
+ </div>
+ <div class="hfig" id="hfig">
+  <svg class="seal" viewBox="0 0 160 160" aria-hidden="true"><defs><path id="cp" d="M80 80m-62 0a62 62 0 1 1 124 0a62 62 0 1 1-124 0"/></defs><text><textPath href="#cp">دار عليا ✦ عبايات فخامة وأناقة ✦ دار عليا ✦ </textPath></text><path d="M80 66l9 14-9 14-9-14z" fill="#E2C27A"/></svg>
+  <div class="harch"><video id="heroImg" src="vid/v01.mp4" poster="vid/v01.jpg" autoplay muted loop playsinline aria-label="فيديو عباية مخملية"></video></div>
+  <a class="hcap" href="#reels" style="text-decoration:none"><img id="hcapImg" src="vid/v01.jpg" alt=""><span><small id="hcapN">16 فيديو</small><b>شوفيها بالحركة ←</b></span></a>
+ </div>
+ <div class="scroll-cue"><i></i>اكتشفي المجموعة</div>
+</section>
+
+<section class="band" id="new">
+ <div class="wrap">
+  <div class="sh rv">
+   <div><h2>وصل حديثاً</h2><p>قطع جديدة كل أسبوع، وعضوات مجتمع واتساب يشاهدنها أولاً.</p></div>
+   <div class="arrows"><button id="nx" aria-label="التالي">→</button><button id="pv" aria-label="السابق">←</button></div>
+  </div>
+  <div class="rail" id="rail"></div>
+ </div>
+</section>
+
+<section class="band dark" id="reels">
+ <div class="wrap">
+  <div class="reels-head rv">
+   <div><h2>شوفيها بالحركة</h2><p>كل عباية بالفيديو، عشان تشوفي القماش والقصّة والتفاصيل كما هي.</p></div>
+   <div class="arrows"><button id="rnx" aria-label="التالي">→</button><button id="rpv" aria-label="السابق">←</button></div>
+  </div>
+  <div class="reels" id="reelRow"></div>
+ </div>
+</section>
+
+<section class="band" style="padding-top:clamp(48px,7vw,110px)">
+ <div class="wrap ed rv">
+  <button class="tile" data-f="occasion" style="--tbg:#2a201c"><img src="img/a11.jpg" alt="" loading="lazy"><div class="tx"><h3 style="color:var(--gold)">للمناسبات</h3><span style="color:var(--gold)">تطريز وتفاصيل لافتة ←</span></div></button>
+  <div class="ed2">
+   <button class="tile" data-f="daily" style="--tbg:#d9cdb9"><img src="img/a13.jpg" alt="" loading="lazy" style="object-position:50% 30%"><div class="tx"><h3>لكل يوم</h3><span>عملية ومريحة ←</span></div></button>
+   <button class="tile" data-f="black" style="--tbg:#121110"><img src="img/a06.jpg" alt="" loading="lazy" style="object-position:50% 30%"><div class="tx"><h3 style="color:var(--gold)">الأسود الكلاسيكي</h3><span style="color:var(--gold)">لا يغيب أبداً ←</span></div></button>
+  </div>
+ </div>
+</section>
+
+<section class="band lt" id="shop" style="padding-top:0">
+ <div class="wrap">
+  <div class="sh rv"><div><h2>كل العبايات</h2></div>
+   <div class="chips" id="chips"></div>
+   <label>ترتيب <select id="sort"><option value="new">الأحدث</option><option value="lo">السعر: الأقل</option><option value="hi">السعر: الأعلى</option></select></label>
+  </div>
+  <div class="grid" id="grid"></div>
+  <p class="note">الأسعار مبدئية: 45 د.أ للعبايات السادة و50 د.أ للمطرزة والمشغولة، وتُعدّل حسب كل قطعة.</p>
+ </div>
+</section>
+
+<section class="band dark" id="about">
+ <div class="wrap">
+  <p class="stmt rv">نختار كل عباية <span class="o">بعناية</span>، ونعرضها لكِ <span style="color:var(--gold)">كما هي</span>.</p>
+  <div class="vals">
+   <div class="rv"><h3>تشكيلة منتقاة</h3><p>احتشام وأناقة في قطع تناسب أكثر من مناسبة.</p></div>
+   <div class="rv" style="transition-delay:.1s"><h3>تفاصيل واضحة</h3><p>صور وفيديوهات تُظهر الخامة واللون والتطريز.</p></div>
+   <div class="rv" style="transition-delay:.2s"><h3>صدق في العرض</h3><p>لا مبالغة في الوصف ولا إخفاء لأي تفصيل.</p></div>
+   <div class="rv" style="transition-delay:.3s"><h3>تواصل قريب</h3><p>نجاوبك عن المقاس واللون قبل تأكيد الطلب.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="community">
+ <div class="wrap comm rv">
+  <div>
+   <h2>مجتمع دار عليا على واتساب</h2>
+   <p style="font-size:17px;margin:14px 0 24px">كوني أول من يشوف المجموعات الجديدة، واسألينا مباشرة عن أي قطعة.</p>
+   <div class="btns" style="animation:none"><a class="btn solid" id="joinWa" href="#" target="_blank" rel="noopener">انضمي الآن <span class="ar">←</span></a><a class="btn insta" href="https://www.instagram.com/daralya2026" target="_blank" rel="noopener">إنستغرام</a></div>
+  </div>
+  <ul>
+   <li>أولوية الاطلاع على المجموعات الجديدة</li>
+   <li>صور وفيديوهات قريبة للتفاصيل</li>
+   <li>أسئلة المقاسات والألوان مباشرة</li>
+   <li>مواعيد البازارات والمعارض</li>
+  </ul>
+ </div>
+</section>
+
+<section class="band" id="how" style="padding-top:0">
+ <div class="wrap">
+  <div class="sh rv"><h2>كيف تطلبين؟</h2></div>
+  <div class="steps">
+   <div class="step rv"><b>١</b><h3>اختاري عبايتك</h3><p>حددي المقاس واللون.</p></div>
+   <div class="step rv" style="transition-delay:.08s"><b>٢</b><h3>أضيفيها للسلة</h3><p>اجمعي أكثر من قطعة في طلب واحد.</p></div>
+   <div class="step rv" style="transition-delay:.16s"><b>٣</b><h3>أرسلي على واتساب</h3><p>رسالة طلب جاهزة بكل التفاصيل.</p></div>
+   <div class="step rv" style="transition-delay:.24s"><b>٤</b><h3>نؤكد معك</h3><p>التوفر والتوصيل وطريقة الدفع.</p></div>
+  </div>
+  <div class="sz rv" id="size">
+   <div><h2 style="font-size:clamp(28px,3.4vw,44px)">دليل المقاسات</h2><p style="color:var(--soft)">المقاس هو طول العباية من الكتف للأسفل. إذا كنتِ بين مقاسين، اسألينا على واتساب.</p><p class="note">أرقام تقريبية شائعة، تُعتمد بعد مطابقتها مع جدول المورد.</p></div>
+   <div class="scroll"><table><thead><tr><th>المقاس</th><th>طول العباية</th><th>طولك تقريباً</th></tr></thead><tbody id="szb"></tbody></table></div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer class="band">
+ <div class="wrap">
+  <p class="big rv">دار عليا</p>
+  <div class="ft">
+   <div><p style="margin:0">عبايات محتشمة بتصاميم وتفاصيل منتقاة، مع تجربة شراء سهلة وتواصل قريب.</p></div>
+   <div><h3>تسوّقي</h3><ul><li><a href="#new">وصل حديثاً</a></li><li><a href="#shop" data-f="daily">لكل يوم</a></li><li><a href="#shop" data-f="occasion">للمناسبات</a></li><li><a href="#shop" data-f="black">الأسود الكلاسيكي</a></li></ul></div>
+   <div><h3>مساعدة</h3><ul><li><a href="#size">دليل المقاسات</a></li><li><a href="#how">طريقة الطلب</a></li><li><a href="#community">مجتمع واتساب</a></li></ul></div>
+   <div><h3>تواصلي معنا</h3><ul><li>واتساب: <span dir="ltr" id="waTxt"></span></li><li><a class="insta" href="https://www.instagram.com/daralya2026" target="_blank" rel="noopener">إنستغرام</a></li><li>نشارك في البازارات والمعارض</li></ul></div>
+  </div>
+  <div class="copy"><span>© 2026 دار عليا للعبايات</span><span>رقم واتساب ورابط المجتمع في الصفحة نموذجيان</span></div>
+ </div>
+</footer>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-label="السلة" aria-hidden="true">
+ <div class="dh"><h2 id="dTitle">سلتك</h2><button class="ib" id="closeDrawer" aria-label="إغلاق"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+ <div class="db" id="dBody"></div>
+ <div class="df lt" id="dFoot"></div>
+</aside>
+<dialog id="qv"><div style="position:relative"><button class="ib x" data-close aria-label="إغلاق"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 6l12 12M18 6 6 18"/></svg></button><div class="qv lt" id="qvBody"></div></div></dialog>
+<dialog id="sd"><div class="srch" style="position:relative"><button class="ib x" data-close aria-label="إغلاق"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 6l12 12M18 6 6 18"/></svg></button><label for="q"><h2 style="font-size:26px;margin-bottom:14px">شو بتدوري عليه؟</h2></label><input id="q" type="search" placeholder="أسود، تطريز، مغلقة…" autocomplete="off"><div class="res" id="res"></div></div></dialog>
+<dialog id="vd" class="vd"><div style="position:relative"><button class="ib x" data-close aria-label="إغلاق"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 6l12 12M18 6 6 18"/></svg></button><video id="vdv" controls playsinline loop></video><div class="vb"><b id="vdt"></b><a class="btn" id="vdw" target="_blank" rel="noopener" href="#">اسألي عنها على واتساب ←</a></div></div></dialog>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+document.documentElement.classList.add('js');
+const CATS={occasion:'مناسبات',daily:'لكل يوم',black:'الأسود',colors:'ألوان'};
+const B='#151413';
+const RAW=[
+ ['a15','عباية خمرية بتطريز خرز أسود',['occasion','colors'],50,'عباية مفتوحة بلون خمري غامق، مع وحدات تطريز بالخرز الأسود على الواجهة والأكمام.',[['خمري','#4a2340']]],
+ ['a16','عباية سوداء بطبعة أزهار وريش',['daily','black'],45,'عباية مفتوحة خفيفة بطبعة أزهار وريش بدرجات البني.',[['أسود',B]]],
+ ['a17','عباية بيج بدانتيل على الأكتاف',['occasion','colors'],50,'دانتيل بلون العاجي على الأكتاف والأكمام مع قماش بيج سادة.',[['بيج','#c9b29d']]],
+ ['a18','عباية سوداء مطرزة بالخرز',['occasion','black'],50,'تطريز ورود بالخرز الأسود على الواجهة والأكمام.',[['أسود',B]]],
+ ['a19','عباية فحمية بأزرار لامعة',['daily','colors'],45,'ياقة واقفة وثلاث أزرار لامعة على الواجهة، بقصّة بسيطة.',[['رمادي فحمي','#4a4846']]],
+ ['a20','عباية رمادية فضية بطبعة أغصان',['daily','colors'],45,'قماش بلمعة خفيفة بطبعة أغصان رمادية، وياقة V.',[['رمادي فضي','#9a958d']]],
+ ['a01','عباية مفتوحة بتطريز ورود سوداء',['occasion','black'],50,'تطريز ورود بالأسود على كامل العباية، يزداد كثافة عند الأطراف السفلية.',[['أسود',B]]],
+ ['a02','عباية سوداء بورود من الخرز',['occasion','black'],50,'ورود صغيرة مشغولة بالخرز موزعة على الواجهة والأكمام.',[['أسود',B]]],
+ ['a03','عباية زيتية بموجة كريستال',['occasion','colors'],50,'ياقة V وخط متموج مزيّن بالكريستال، مع أساور مشغولة بنفس التفصيل.',[['زيتي','#4f4f33']]],
+ ['a04','عباية بنفسجية بأزرار لامعة',['colors'],45,'ياقة مميزة وأزرار مزخرفة لامعة على الواجهة، بقصّة انسيابية.',[['بنفسجي','#4a1f3d']]],
+ ['a05','عباية كحلية مضلّعة',['daily','colors'],50,'قماش بملمس مضلّع مع أشرطة لامعة على الياقة والأكمام.',[['كحلي','#1f2a4d']]],
+ ['a06','عباية سوداء بخطوط ناعمة',['daily','black'],50,'خطوط طولية خفيفة بنفس اللون، ياقة صغيرة وتصميم بسيط.',[['أسود',B]]],
+ ['a07','عباية مفتوحة بنقشة لامعة',['occasion','black'],50,'نقوش لامعة على شكل باقات موزعة على كامل العباية.',[['فحمي','#2b2826']]],
+ ['a08','عباية سوداء بطبعة وردية',['daily','black'],50,'طبعة فنية بالوردي والرمادي على الأطراف السفلية والأكمام.',[['أسود ووردي',B]]],
+ ['a09','عباية رمادية بطبعة أزهار',['daily','colors'],40,'طبعة أزهار ناعمة على قماش رمادي، بقصّة مفتوحة واسعة.',[['رمادي','#8a8a88']]],
+ ['a10','عباية بطبعة رخامية زرقاء',['occasion','colors'],40,'عباية مفتوحة مع قطعة داخلية بنفس الطبعة الرخامية الزرقاء.',[['أزرق','#1d3f8a']]],
+ ['a11','عباية سوداء بتطريز ورود وردية',['occasion','black'],50,'ورود وردية صغيرة مطرزة وموزعة على كامل العباية.',[['أسود',B]]],
+ ['a12','عباية شفافة مشغولة بالخرز',['occasion','black'],40,'قماش خفيف شفاف بأغصان وورود مشغولة بالخرز.',[['أسود',B]]],
+ ['a13','عباية خضراء بأساور مطرزة',['daily','colors'],50,'لون أخضر هادئ مع تطريز ورود على الأكمام.',[['أخضر','#9aa58e']]],
+ ['a14','عباية عنابية بتطريز تراثي',['occasion','colors'],35,'تطريز هندسي تراثي على الواجهة والأكمام مع صف من اللؤلؤ.',[['عنابي','#5c1626']]]
+];
+const NEW0=['a15','a16','a17','a18','a19','a20','a03','a14','a10','a11','a13','a04','a01','a07'];
+const P0=[{"id": "a16", "t": "عباية سوداء بطبعة أزهار وريش", "cs": ["daily", "black"], "p": 45, "f": "عباية مفتوحة خفيفة بطبعة أزهار وريش بدرجات البني.", "cl": [{"n": "أسود", "h": "#151413"}], "img": "img/a16.jpg", "isNew": true, "hidden": false, "soldOut": true, "order": 0}, {"id": "a15", "t": "عباية خمرية بتطريز خرز أسود", "cs": ["occasion", "colors"], "p": 50, "f": "عباية مفتوحة بلون خمري غامق، مع وحدات تطريز بالخرز الأسود على الواجهة والأكمام.", "cl": [{"n": "خمري", "h": "#4a2340"}], "img": "img/a15.jpg", "isNew": true, "hidden": false, "soldOut": true, "order": 1}, {"id": "a17", "t": "عباية بيج بدانتيل على الأكتاف", "cs": ["occasion", "colors"], "p": 50, "f": "دانتيل بلون العاجي على الأكتاف والأكمام مع قماش بيج سادة.", "cl": [{"n": "بيج", "h": "#c9b29d"}], "img": "img/a17.jpg", "isNew": true, "hidden": false, "soldOut": true, "order": 2}, {"id": "a18", "t": "عباية سوداء مطرزة بالخرز", "cs": ["occasion", "black"], "p": 50, "f": "تطريز ورود بالخرز الأسود على الواجهة والأكمام.", "cl": [{"n": "أسود", "h": "#151413"}], "img": "img/a18.jpg", "isNew": true, "hidden": false, "soldOut": true, "order": 3}, {"id": "a19", "t": "عباية فحمية بأزرار لامعة", "cs": ["daily", "colors"], "p": 45, "f": "ياقة واقفة وثلاث أزرار لامعة على الواجهة، بقصّة بسيطة.", "cl": [{"n": "رمادي فحمي", "h": "#4a4846"}], "img": "img/a19.jpg", "isNew": true, "hidden": false, "soldOut": false, "order": 4}, {"id": "a20", "t": "عباية رمادية فضية بطبعة أغصان", "cs": ["daily", "colors"], "p": 45, "f": "قماش بلمعة خفيفة بطبعة أغصان رمادية، وياقة V.", "cl": [{"n": "رمادي فضي", "h": "#9a958d"}], "img": "img/a20.jpg", "isNew": true, "hidden": false, "soldOut": false, "order": 5}, {"id": "a01", "t": "عباية مفتوحة بتطريز ورود سوداء", "cs": ["occasion", "black"], "p": 50, "f": "تطريز ورود بالأسود على كامل العباية، يزداد كثافة عند الأطراف السفلية.", "cl": [{"n": "أسود", "h": "#151413"}], "img": "img/a01.jpg", "isNew": true, "hidden": false, "soldOut": false, "order": 6}, {"id": "a02", "t": "عباية سوداء بورود من الخرز", "cs": ["occasion", "black"], "p": 50, "f": "ورود صغيرة مشغولة بالخرز موزعة على الواجهة والأكمام.", "cl": [{"n": "أسود", "h": "#151413"}], "img": "img/a02.jpg", "isNew": false, "hidden": false, "soldOut": false, "order": 7}, {"id": "a03", "t": "عباية زيتية بموجة كريستال", "cs": ["occasion", "colors"], "p": 50, "f": "ياقة V وخط متموج مزيّن بالكريستال، مع أساور مشغولة بنفس التفصيل.", "cl": [{"n": "زيتي", "h": "#4f4f33"}], "img": "img/a03.jpg", "isNew": true, "hidden": false, "soldOut": false, "order": 8}, {"id": "a04", "t": "عباية بنفسجية بأزرار لامعة", "cs": ["colors"], "p": 45, "f": "ياقة مميزة وأزرار مزخرفة لامعة على الواجهة، بقصّة انسيابية.", "cl": [{"n": "بنفسجي", "h": "#4a1f3d"}], "img": "img/a04.jpg", "isNew": true, "hidden": false, "soldOut": false, "order": 9}, {"id": "a05", "t": "عباية كحلية مضلّعة", "cs": ["daily", "colors"], "p": 50, "f": "قماش بملمس مضلّع مع أشرطة لامعة على الياقة والأكمام.", "cl": [{"n": "كحلي", "h": "#1f2a4d"}], "img": "img/a05.jpg", "isNew": false, "hidden": false, "soldOut": false, "order": 10}, {"id": "a06", "t": "عباية سوداء بخطوط ناعمة", "cs": ["daily", "black"], "p": 50, "f": "خطوط طولية خفيفة بنفس اللون، ياقة صغيرة وتصميم بسيط.", "cl": [{"n": "أسود", "h": "#151413"}], "img": "img/a06.jpg", "isNew": false, "hidden": false, "soldOut": false, "order": 11}, {"id": "a07", "t": "عباية مفتوحة بنقشة لامعة", "cs": ["occasion", "black"], "p": 50, "f": "نقوش لامعة على شكل باقات موزعة على كامل العباية.", "cl": [{"n": "فحمي", "h": "#2b2826"}], "img": "img/a07.jpg", "isNew": true, "hidden": false, "soldOut": false, "order": 12}, {"id": "a08", "t": "عباية سوداء بطبعة وردية", "cs": ["daily", "black"], "p": 50, "f": "طبعة فنية بالوردي والرمادي على الأطراف السفلية والأكمام.", "cl": [{"n": "أسود ووردي", "h": "#151413"}], "img": "img/a08.jpg", "isNew": false, "hidden": false, "soldOut": false, "order": 13}, {"id": "a09", "t": "عباية رمادية بطبعة أزهار", "cs": ["daily", "colors"], "p": 40, "f": "طبعة أزهار ناعمة على قماش رمادي، بقصّة مفتوحة واسعة.", "cl": [{"n": "رمادي", "h": "#8a8a88"}], "img": "img/a09.jpg", "isNew": false, "hidden": false, "soldOut": false, "order": 14}, {"id": "a10", "t": "عباية بطبعة رخامية زرقاء", "cs": ["occasion", "colors"], "p": 40, "f": "عباية مفتوحة مع قطعة داخلية بنفس الطبعة الرخامية الزرقاء.", "cl": [{"n": "أزرق", "h": "#1d3f8a"}], "img": "img/a10.jpg", "isNew": true, "hidden": false, "soldOut": false, "order": 15}, {"id": "a11", "t": "عباية سوداء بتطريز ورود وردية", "cs": ["occasion", "black"], "p": 50, "f": "ورود وردية صغيرة مطرزة وموزعة على كامل العباية.", "cl": [{"n": "أسود", "h": "#151413"}], "img": "img/a11.jpg", "isNew": true, "hidden": false, "soldOut": false, "order": 16}, {"id": "a12", "t": "عباية شفافة مشغولة بالخرز", "cs": ["occasion", "black"], "p": 40, "f": "قماش خفيف شفاف بأغصان وورود مشغولة بالخرز.", "cl": [{"n": "أسود", "h": "#151413"}], "img": "img/a12.jpg", "isNew": false, "hidden": false, "soldOut": false, "order": 17}, {"id": "a13", "t": "عباية خضراء بأساور مطرزة", "cs": ["daily", "colors"], "p": 50, "f": "لون أخضر هادئ مع تطريز ورود على الأكمام.", "cl": [{"n": "أخضر", "h": "#9aa58e"}], "img": "img/a13.jpg", "isNew": true, "hidden": false, "soldOut": false, "order": 18}, {"id": "a14", "t": "عباية عنابية بتطريز تراثي", "cs": ["occasion", "colors"], "p": 35, "f": "تطريز هندسي تراثي على الواجهة والأكمام مع صف من اللؤلؤ.", "cl": [{"n": "عنابي", "h": "#5c1626"}], "img": "img/a14.jpg", "isNew": true, "hidden": false, "soldOut": false, "order": 19}];
+const VT=['عباية سوداء بكشكش على الواجهة','عباية سوداء بطبعة رمادية','عباية مفتوحة بنقشة بيزلي','عباية سوداء بتفاصيل منقّطة','عباية كحلية بأكمام مطرزة','عباية مخملية زيتية','عباية رمادية بأزرار لامعة','عباية بنفسجية بتطريز دانتيل','عباية سوداء بورود فضية','عباية بطبعة أغصان رمادية','عباية بيج بطبعة ناعمة','عباية سوداء بتطريز أغصان بيضاء','عباية شفافة بورود داكنة','عباية بنية بتطريز ورود','تفاصيل ورود مشغولة بالخرز','عباية سوداء بورود ملوّنة','عباية سوداء بورود زرقاء بارزة'];
+const vn=i=>'v'+String(i+1).padStart(2,'0');
+const R0=[0,2,5,4,10,11,13,1,3,7,8,12,15,6,9,14].map((i,k)=>({id:vn(i),t:VT[i],src:'vid/'+vn(i)+'.mp4',poster:'vid/'+vn(i)+'.jpg',hidden:false,order:k}));
+const S0={wa:'962780946565',insta:'https://www.instagram.com/daralya2026',community:'https://whatsapp.com/channel/0029VbDUPsn7DAX7e6BMvR1w',tick:['وصل حديثاً','اطلبي عبر واتساب','عبايات المناسبات','الأسود الكلاسيكي','أولوية لعضوات المجتمع'],hero:'v01',seeded:true};
+const SIZES=[['52','132 سم','150 – 155 سم'],['54','137 سم','155 – 160 سم'],['56','142 سم','160 – 165 سم'],['58','147 سم','165 – 170 سم'],['60','152 سم','170 – 175 سم']];
+
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl=u=>{u=String(u||'');return /^(img\/|vid\/|\/_blob\/|https:\/\/)/.test(u)?u:''};
+const hex=h=>/^#[0-9a-f]{6}$/i.test(h||'')?h:'#151413';
+const load=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}};
+const save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+const jd=n=>n+' د.أ';
+const normP=d=>({id:String(d.id),t:String(d.t||'عباية'),cs:(Array.isArray(d.cs)?d.cs:[]).filter(c=>CATS[c]),p:Math.max(0,Number(d.p)||0),f:String(d.f||''),cl:(Array.isArray(d.cl)&&d.cl.length?d.cl:[{n:'أسود',h:B}]).map(c=>({n:String(c?.n||'لون'),h:hex(c?.h)})),img:safeUrl(d.img),isNew:!!d.isNew,hidden:!!d.hidden,soldOut:!!d.soldOut,order:Number(d.order)||0});
+const normR=d=>({id:String(d.id),t:String(d.t||''),src:safeUrl(d.src),poster:safeUrl(d.poster),hidden:!!d.hidden,order:Number(d.order)||0});
+const normS=d=>({wa:String(d.wa||S0.wa).replace(/\D/g,''),insta:safeUrl(d.insta)||S0.insta,community:safeUrl(d.community),tick:Array.isArray(d.tick)?d.tick.map(String).filter(Boolean):S0.tick,hero:String(d.hero||S0.hero),seeded:!!d.seeded});
+
+let S={...S0},dbP=null,dbR=null;
+const byOrder=(a,b)=>a.order-b.order;
+const allP=()=>(dbP&&(dbP.length||S.seeded)?dbP:P0).slice().sort(byOrder);
+const allR=()=>(dbR&&(dbR.length||S.seeded)?dbR:R0).slice().sort(byOrder);
+const PV=()=>allP().filter(p=>!p.hidden);
+const RV=()=>allR().filter(r=>!r.hidden&&r.src);
+const byId=id=>allP().find(p=>p.id===id);
+let cart=load('da_cart3',[]),wish=load('da_wish3',[]),filter='all',sort='new';
+const cartOK=()=>cart.filter(it=>{const p=byId(it.id);return p&&!p.soldOut});
+const img=p=>p.img?`<img src="${esc(p.img)}" alt="${esc(p.t)}" loading="lazy" decoding="async">`:'';
+$('#szb').innerHTML=SIZES.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td></tr>`).join('');
+
+function applySettings(){
+ $('#waTxt').textContent='+'+S.wa;
+ $('#joinWa').href=S.community||('https://wa.me/'+S.wa+'?text='+encodeURIComponent('مرحباً، أود الانضمام إلى مجتمع دار عليا'));
+ document.querySelectorAll('.insta').forEach(a=>a.href=S.insta);
+ const T=S.tick.length?S.tick:S0.tick;
+ $('#tick').innerHTML=[...T,...T,...T,...T].map(t=>`<span>${esc(t)}</span>`).join('');
+ const h=allR().find(r=>r.id===S.hero&&r.src)||RV()[0];
+ const hv=$('#heroImg');
+ if(h&&hv.getAttribute('src')!==h.src){hv.src=h.src;hv.poster=h.poster||'';if(!rm)hv.play().catch(()=>{})}
+ $('#hcapImg').src=(RV()[0]?.poster)||'';$('#hcapN').textContent=RV().length+' فيديو';
+}
+
+const card=(p,i,tagNew)=>`<article class="card${p.soldOut?' so':''}"><button class="ph" data-qv="${esc(p.id)}" aria-label="عرض ${esc(p.t)}">${img(p)}</button>${p.soldOut?'<span class="tag sold">نفذت الكمية</span>':tagNew?'<span class="tag">جديد</span>':''}<button class="heart" data-w="${esc(p.id)}" aria-pressed="${wish.includes(p.id)}" aria-label="المفضلة"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 20s-7.5-4.6-7.5-10A4.2 4.2 0 0 1 12 7.6 4.2 4.2 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10z"/></svg></button><button class="qa" data-qv="${esc(p.id)}">${p.soldOut?'نفذت الكمية':'+ أضيفي للسلة'}</button><div class="meta"><h3>${esc(p.t)}</h3><span class="price">${jd(p.p)}</span></div><div class="sw">${p.cl.map(x=>`<i style="background:${x.h}" title="${esc(x.n)}"></i>`).join('')}</div></article>`;
+function rail(){const L=PV().filter(p=>p.isNew&&!p.soldOut);$('#rail').innerHTML=L.length?L.map((p,i)=>card(p,i,true)).join(''):'<p class="empty">قريباً قطع جديدة.</p>'}
+function chips(){$('#chips').innerHTML=[['all','الكل'],...Object.entries(CATS)].map(([k,v])=>`<button class="chip" data-f="${k}" aria-pressed="${filter===k}">${v}</button>`).join('')}
+function grid(){
+ let L=PV().filter(p=>filter==='all'||p.cs.includes(filter));
+ if(sort==='lo')L=[...L].sort((a,b)=>a.p-b.p);
+ if(sort==='hi')L=[...L].sort((a,b)=>b.p-a.p);
+ L=[...L.filter(p=>!p.soldOut),...L.filter(p=>p.soldOut)];
+ $('#grid').innerHTML=L.length?L.map((p,i)=>card(p,i,false).replace('<article class="card"',`<article class="card fade" style="animation-delay:${Math.min(i,10)*.05}s"`)).join(''):'<p class="empty">لا توجد قطع في هذا القسم حالياً.</p>';
+}
+function counts(b){const n=cartOK().reduce((s,i)=>s+i.q,0);$('#cc').textContent=n;$('#cc').hidden=!n;const w=wish.filter(id=>byId(id));$('#wc').textContent=w.length;$('#wc').hidden=!w.length;if(b){const el=$(b);el.classList.remove('bump');void el.offsetWidth;el.classList.add('bump')}}
+function setFilter(f){filter=f;chips();grid()}
+
+let sel={};
+function quick(id){
+ const p=byId(id);if(!p)return;sel={id,s:'',c:p.cl[0].n};
+ $('#qvBody').innerHTML=`<div class="ph">${img(p)}</div><div style="padding-top:20px"><small style="color:var(--soft)">${p.cs.map(c=>CATS[c]).join(' · ')}</small><h2>${esc(p.t)}</h2><p class="price" style="font-size:26px;margin:12px 0">${jd(p.p)}${p.soldOut?' <span class="tag sold" style="position:static;vertical-align:middle">نفذت الكمية</span>':''}</p><p style="color:var(--soft)">${esc(p.f)}</p><b>اللون</b><div class="opt" id="oc">${p.cl.map(c=>`<button data-c="${esc(c.n)}" aria-pressed="${c.n===sel.c}"><i style="display:inline-block;width:12px;height:12px;border-radius:50%;background:${c.h};margin-left:6px;vertical-align:-1px"></i>${esc(c.n)}</button>`).join('')}</div>${p.soldOut?`<p class="soldnote">هالعباية نفذت كميتها حالياً.</p><div style="display:flex;flex-wrap:wrap;gap:10px"><a class="btn solid" target="_blank" rel="noopener" href="https://wa.me/${S.wa}?text=${encodeURIComponent('مرحباً دار عليا، بدي أعرف إذا رح ترجع: '+p.t)}">اسألي عن توفرها <span class="ar">←</span></a>`:`<b>المقاس</b> <a href="#size" data-close style="font-size:14px">دليل المقاسات</a><div class="opt" id="os">${SIZES.map(s=>`<button data-s="${s[0]}" aria-pressed="false">${s[0]}</button>`).join('')}</div><p id="err" style="color:#8a2f2f;min-height:1.6em;margin:0"></p><div style="display:flex;flex-wrap:wrap;gap:10px"><button class="btn solid" id="addBtn">أضيفي للسلة <span class="ar">←</span></button>`}<button class="btn" data-w="${esc(p.id)}" id="qw">${wish.includes(p.id)?'في المفضلة ♥':'للمفضلة ♡'}</button></div></div>`;
+ $('#qv').showModal();
+}
+$('#qvBody').addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.c){sel.c=b.dataset.c;$('#oc').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b))}
+ if(b.dataset.s){sel.s=b.dataset.s;$('#err').textContent='';$('#os').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b))}
+ if(b.id==='addBtn'){if(!sel.s){$('#err').textContent='اختاري المقاس أولاً';$('#os').animate?.([{transform:'translateX(0)'},{transform:'translateX(-8px)'},{transform:'translateX(8px)'},{transform:'translateX(0)'}],{duration:300});return}
+  cart=cartOK();const ex=cart.find(i=>i.id===sel.id&&i.s===sel.s&&i.c===sel.c);ex?ex.q++:cart.push({id:sel.id,s:sel.s,c:sel.c,q:1});save('da_cart3',cart);counts('#openCart');$('#qv').close();openDrawer('cart');toast('أُضيفت للسلة ✓')}
+});
+
+let mode='cart';
+function drawer(){
+ const Bd=$('#dBody'),F=$('#dFoot');
+ const thumb=p=>`<div class="ph">${img(p)}</div>`;
+ if(mode==='wish'){
+  $('#dTitle').textContent='المفضلة';
+  const W=wish.map(byId).filter(Boolean);
+  Bd.innerHTML=W.length?W.map(p=>`<div class="li">${thumb(p)}<div><b>${esc(p.t)}</b><small>${jd(p.p)}</small></div><div><button class="rm" data-qv="${esc(p.id)}">اختاري المقاس</button><br><button class="rm" data-w="${esc(p.id)}">إزالة</button></div></div>`).join(''):'<p class="empty">ما في قطع بالمفضلة لسا. اضغطي ♡ على أي عباية.</p>';
+  F.innerHTML='';return;
+ }
+ cart=cartOK();
+ $('#dTitle').textContent='سلتك';
+ if(!cart.length){Bd.innerHTML='<p class="empty">سلتك فاضية.</p>';F.innerHTML='<a class="btn solid" href="#new" data-closeall>تسوّقي الجديد</a>';return}
+ Bd.innerHTML=cart.map((it,i)=>{const p=byId(it.id);return `<div class="li">${thumb(p)}<div><b>${esc(p.t)}</b><small>مقاس ${esc(it.s)} · ${esc(it.c)}</small><div class="qty"><button data-dec="${i}" aria-label="إنقاص">−</button><span>${it.q}</span><button data-inc="${i}" aria-label="زيادة">+</button></div></div><div style="text-align:left"><span class="price">${jd(p.p*it.q)}</span><br><button class="rm" data-rm="${i}">إزالة</button></div></div>`}).join('');
+ const tot=cart.reduce((s,it)=>s+byId(it.id).p*it.q,0);
+ F.innerHTML=`<div class="tot"><span>المجموع</span><span>${jd(tot)}</span></div><small>التوصيل وطريقة الدفع نؤكدها معك على واتساب.</small><a class="btn solid" target="_blank" rel="noopener" href="https://wa.me/${S.wa}?text=${encodeURIComponent(msg())}">أرسلي الطلب عبر واتساب <span class="ar">←</span></a><button class="btn" id="cpy">انسخي نص الطلب</button>`;
+}
+function msg(){
+ const C=cartOK();
+ const L=C.map(it=>{const p=byId(it.id);return `• ${p.t} | مقاس ${it.s} | ${it.c} | العدد ${it.q} | ${jd(p.p*it.q)}`});
+ return ['مرحباً دار عليا، أود طلب:',...L,'المجموع: '+jd(C.reduce((s,it)=>s+byId(it.id).p*it.q,0)),'الاسم:','المدينة والعنوان:'].join('\n');
+}
+function openDrawer(m){mode=m;drawer();$('#drawer').classList.add('on');$('#drawer').setAttribute('aria-hidden','false');$('#scrim').classList.add('on')}
+function closeDrawer(){$('#drawer').classList.remove('on');$('#drawer').setAttribute('aria-hidden','true');$('#scrim').classList.remove('on')}
+$('#dBody').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+ if(d.inc){cart[+d.inc].q++}else if(d.dec){cart[+d.dec].q>1?cart[+d.dec].q--:cart.splice(+d.dec,1)}else if(d.rm){cart.splice(+d.rm,1)}else return;
+ save('da_cart3',cart);counts('#openCart');drawer()});
+$('#dFoot').addEventListener('click',e=>{
+ if(e.target.closest('#cpy')){const t=msg();navigator.clipboard?navigator.clipboard.writeText(t).then(()=>toast('نُسخ نص الطلب ✓'),()=>toast('تعذّر النسخ، استخدمي زر واتساب')):toast('تعذّر النسخ، استخدمي زر واتساب')}
+ if(e.target.closest('[data-closeall]'))closeDrawer();
+});
+let tt;function toast(t){const el=$('#toast');el.textContent=t;el.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>el.classList.remove('on'),2400)}
+function toggleWish(id){wish=wish.includes(id)?wish.filter(x=>x!==id):[...wish,id];save('da_wish3',wish);counts('#openWish');
+ document.querySelectorAll('.heart').forEach(h=>{if(h.dataset.w===id)h.setAttribute('aria-pressed',wish.includes(id))});
+ if($('#drawer').classList.contains('on'))drawer();const q=$('#qw');if(q&&q.dataset.w===id)q.textContent=wish.includes(id)?'في المفضلة ♥':'للمفضلة ♡';toast(wish.includes(id)?'أُضيفت للمفضلة ♥':'أُزيلت من المفضلة')}
+
+document.addEventListener('click',e=>{
+ const t=e.target.closest('[data-f],[data-qv],[data-w],[data-close]');if(!t)return;
+ if(t.dataset.close!==undefined){t.closest('dialog')?.close();return}
+ if(t.dataset.w){e.preventDefault();toggleWish(t.dataset.w);return}
+ if(t.dataset.qv){if(t.closest('#drawer'))closeDrawer();if($('#sd').open)$('#sd').close();quick(t.dataset.qv);return}
+ if(t.dataset.f){setFilter(t.dataset.f);$('#nav').classList.remove('open');$('#burger').setAttribute('aria-expanded','false');if(t.classList.contains('tile'))$('#shop').scrollIntoView()}
+});
+$('#sort').addEventListener('change',e=>{sort=e.target.value;grid()});
+$('#openCart').onclick=()=>openDrawer('cart');
+$('#openWish').onclick=()=>openDrawer('wish');
+$('#closeDrawer').onclick=closeDrawer;$('#scrim').onclick=closeDrawer;
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeDrawer()});
+$('#burger').onclick=()=>{const o=$('#nav').classList.toggle('open');$('#burger').setAttribute('aria-expanded',o)};
+$('#nav').addEventListener('click',e=>{if(e.target.closest('a'))$('#nav').classList.remove('open')});
+$('#openSearch').onclick=()=>{$('#sd').showModal();$('#q').value='';res();$('#q').focus()};
+function res(){const q=$('#q').value.trim();const L=q?PV().filter(p=>(p.t+p.f+p.cl.map(c=>c.n).join(' ')+p.cs.map(c=>CATS[c]).join(' ')).includes(q)):PV();$('#res').innerHTML=L.length?L.map(p=>`<button data-qv="${esc(p.id)}"><span>${esc(p.t)}${p.soldOut?' · نفذت':''}</span><span class="price">${jd(p.p)}</span></button>`).join(''):'<p class="empty">ما في نتائج. جربي: أسود، تطريز، مطرزة.</p>'}
+$('#q').addEventListener('input',res);
+for(const d of document.querySelectorAll('dialog'))d.addEventListener('click',e=>{if(e.target===d&&d.id!=='adm')d.close()});
+const railEl=$('#rail');
+const step=()=>(railEl.querySelector('.card')?.offsetWidth||280)+20;
+$('#nx').onclick=()=>railEl.scrollBy({left:-step(),behavior:'smooth'});
+$('#pv').onclick=()=>railEl.scrollBy({left:step(),behavior:'smooth'});
+
+const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const els=[...document.querySelectorAll('.rv')];
+if('IntersectionObserver' in window&&!rm){const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});els.forEach(el=>io.observe(el))}
+setTimeout(()=>els.forEach(el=>el.classList.add('in')),rm?0:2600);
+const hdr=$('#hdr'),hf=$('#heroImg');
+let tk=false;
+addEventListener('scroll',()=>{if(tk)return;tk=true;requestAnimationFrame(()=>{const y=scrollY;hdr.classList.toggle('sc',y>10);if(!rm&&y<900)hf.style.setProperty('--py',(y*.18)+'px');tk=false})},{passive:true});
+if(rm){hf.removeAttribute('autoplay');hf.pause()}
+
+const reelRow=$('#reelRow');
+const vio=('IntersectionObserver' in window&&!rm)?new IntersectionObserver(es=>es.forEach(x=>{const v=x.target;if(x.isIntersecting){v.preload='auto';v.play().catch(()=>{})}else v.pause()}),{threshold:.55}):null;
+function reels(){
+ const L=RV();
+ vio?.disconnect();
+ reelRow.innerHTML=L.length?L.map(r=>`<button class="reel" data-v="${esc(r.id)}" aria-label="شغّلي فيديو ${esc(r.t)}"><video src="${esc(r.src)}" poster="${esc(r.poster)}" muted loop playsinline preload="none"></video><span class="pl" aria-hidden="true">▶</span><span class="cap">${esc(r.t)}</span></button>`).join(''):'<p class="empty" style="color:#cfc5b6">قريباً فيديوهات جديدة.</p>';
+ if(vio)reelRow.querySelectorAll('video').forEach(v=>vio.observe(v));
+}
+const rstep=()=>(reelRow.querySelector('.reel')?.offsetWidth||220)+14;
+$('#rnx').onclick=()=>reelRow.scrollBy({left:-rstep(),behavior:'smooth'});
+$('#rpv').onclick=()=>reelRow.scrollBy({left:rstep(),behavior:'smooth'});
+reelRow.addEventListener('click',e=>{const b=e.target.closest('.reel');if(!b)return;const r=allR().find(x=>x.id===b.dataset.v);if(!r)return;const v=$('#vdv');v.src=r.src;v.poster=r.poster;$('#vdt').textContent=r.t;$('#vdw').href='https://wa.me/'+S.wa+'?text='+encodeURIComponent('مرحباً دار عليا، بسأل عن العباية بالفيديو: '+r.t);$('#vd').showModal();v.muted=false;v.play().catch(()=>{})});
+$('#vd').addEventListener('close',()=>$('#vdv').pause());
+
+function renderAll(){rail();chips();grid();reels();counts();applySettings();if($('#drawer').classList.contains('on'))drawer()}
+renderAll();
+
+
+}
+</script>
+</body>
+</html>
