@@ -125,7 +125,8 @@ nav a:hover{background:var(--stone)}
 .rail{display:flex;gap:clamp(12px,1.6vw,22px);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:16px;scrollbar-width:thin;scrollbar-color:var(--bron) transparent}
 .rail .card{flex:0 0 clamp(220px,24vw,320px);scroll-snap-align:start}
 .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:34px clamp(12px,1.6vw,22px)}
-.card{position:relative}
+.card{position:relative;display:grid;grid-template-columns:minmax(0,1fr);align-content:start}
+.card>.ph{grid-area:1/1}
 .ph{position:relative;aspect-ratio:3/4;border-radius:22px;overflow:hidden;background:var(--tone,#e3dacb);display:block;width:100%;border:0;padding:0}
 .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease)}
 .card:hover .ph img{transform:scale(1.06)}
@@ -139,10 +140,11 @@ nav a:hover{background:var(--stone)}
 .heart svg{width:20px;height:20px}
 .heart[aria-pressed=true] svg{fill:var(--blk)}
 .heart[aria-pressed=true]{animation:bump .45s var(--ease)}
-.qa{position:absolute;inset:auto 12px 12px 12px;min-height:48px;border:0;border-radius:30px;background:var(--blk);color:var(--ivo);font-weight:600;transform:translateY(140%);transition:transform .45s var(--ease);z-index:2}
-.card:hover .qa,.qa:focus-visible{transform:none}
+.qa{position:relative;grid-area:1/1;align-self:end;margin:0 12px 12px;min-height:48px;border:0;border-radius:30px;background:var(--blk);color:var(--ivo);font-weight:600;opacity:0;transform:translateY(12px);transition:opacity .35s var(--ease),transform .45s var(--ease);z-index:2}
+.card:hover .qa,.qa:focus-visible{opacity:1;transform:none}
+@media(hover:none){.qa{opacity:1;transform:none}}
 .meta{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-top:14px}
-.meta h3{font:600 16px/1.4 "IBM Plex Sans Arabic"}
+.meta h3{font:600 16px/1.4 "IBM Plex Sans Arabic";min-width:0}
 .price{font:600 17px "IBM Plex Sans Arabic";white-space:nowrap}
 .sw{display:flex;gap:6px;margin-top:8px}
 .sw i{width:14px;height:14px;border-radius:50%;border:1px solid rgba(0,0,0,.2)}
@@ -301,7 +303,8 @@ nav a{font:700 24px "Aref Ruqaa",serif;padding:10px 12px}
 .ed2{grid-template-rows:none}
 .ed2 .tile{min-height:300px}
 .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-.qa{transform:none;min-height:40px;font-size:14px}
+.qa{opacity:1;transform:none;min-height:40px;font-size:14px;margin:0 8px 8px}
+.meta{flex-direction:column;align-items:flex-start;gap:2px;margin-top:10px}
 .qv .ph{max-width:280px;margin-inline:auto}
 }
 @media(max-width:460px){.vals,.steps,.ft{grid-template-columns:1fr}}
