@@ -300,6 +300,12 @@ dialog::backdrop{background:rgba(18,17,16,.55);backdrop-filter:blur(4px)}
 .baz h2{color:var(--ivo)}
 .baz .bd{font-size:clamp(20px,2.4vw,26px);color:var(--gold);margin:10px 0 4px;font-weight:600}
 .baz p{color:#cfc5b6;margin:0}
+.bzp{margin-top:clamp(40px,6vw,72px);padding-top:28px;border-top:1px solid rgba(226,194,122,.25)}
+.bzp h3{font-size:clamp(24px,3vw,34px);color:var(--gold)}
+.bzp p{color:#cfc5b6;margin:6px 0 18px}
+.bzg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.bzg img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:18px;display:block;background:#2b241f}
+@media(max-width:760px){.bzg{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-inline:calc(-1*max(4vw,16px));padding-inline:max(4vw,16px)}.bzg img{flex:0 0 78%;scroll-snap-align:center}}
 
 @media(max-width:1000px){
 .hd{grid-template-columns:auto 1fr auto}
@@ -441,7 +447,8 @@ nav a{font:700 24px "Aref Ruqaa",serif;padding:10px 12px}
 </section>
 
 <section class="band dark" id="bazaar">
- <div class="wrap baz rv">
+ <div class="wrap">
+ <div class="baz rv" id="bzNext">
   <div>
    <small class="bk">البازار الجاي</small>
    <h2>بازار فندق لاند مارك</h2>
@@ -449,6 +456,16 @@ nav a{font:700 24px "Aref Ruqaa",serif;padding:10px 12px}
    <p>زوري جناح دار عليا، وشوفي العبايات وجرّبيها عن قرب.</p>
   </div>
   <a class="btn solid" href="https://www.google.com/maps/search/?api=1&amp;query=Landmark+Hotel+Amman" target="_blank" rel="noopener">الموقع على الخريطة <span class="ar">←</span></a>
+ </div>
+ <div class="bzp rv">
+  <h3>من بازاراتنا السابقة</h3>
+  <p>بازار الفرح · مكة مول، عمّان · تشرين الأول 2026</p>
+  <div class="bzg">
+   <img src="img/bz1-600.webp" srcset="img/bz1-600.webp 600w, img/bz1.jpg 900w" sizes="(max-width:760px) 78vw, 33vw" alt="جناح دار عليا في بازار الفرح: عبايات معلّقة ومراية عليها شعار دار عليا" loading="lazy" decoding="async">
+   <img src="img/bz2-600.webp" srcset="img/bz2-600.webp 600w, img/bz2.jpg 900w" sizes="(max-width:760px) 78vw, 33vw" alt="زبونة تجرّب عباية قدام مراية دار عليا" loading="lazy" decoding="async">
+   <img src="img/bz3-600.webp" srcset="img/bz3-600.webp 600w, img/bz3.jpg 900w" sizes="(max-width:760px) 78vw, 33vw" alt="من أجواء بازار الفرح" loading="lazy" decoding="async">
+  </div>
+ </div>
  </div>
 </section>
 
@@ -500,7 +517,7 @@ document.addEventListener('error',function(e){var i=e.target;if(i&&i.tagName==='
 <script>
 {
 document.documentElement.classList.add('js');
-if(Date.now()>new Date('2027-01-11T00:00:00+03:00').getTime()){document.getElementById('bazaar')?.remove();document.querySelector('a[href="#bazaar"]')?.parentElement.remove()}
+if(Date.now()>new Date('2027-01-11T00:00:00+03:00').getTime()){document.getElementById('bzNext')?.remove()}
 const CATS={occasion:'مناسبات',daily:'لكل يوم',black:'الأسود',colors:'ألوان'};
 const B='#151413';
 const RAW=[
