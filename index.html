@@ -587,7 +587,9 @@ function applySettings(){
  $('#waFloat').href='https://wa.me/'+S.wa+'?text='+encodeURIComponent('مرحباً دار عليا، عندي سؤال');
  $('#joinWa').href=S.community||('https://wa.me/'+S.wa+'?text='+encodeURIComponent('مرحباً، أود الانضمام إلى مجتمع دار عليا'));
  document.querySelectorAll('.insta').forEach(a=>a.href=S.insta);
- const T=S.tick.length?S.tick:S0.tick;
+ let T=S.tick.length?S.tick:S0.tick;
+ /* بعد بازار لاند مارك (10 كانون الثاني 2027) بيرجع الشريط للجمل القديمة لحاله */
+ if(Date.now()>new Date('2027-01-11T00:00:00+03:00').getTime()&&T.some(t=>/بازار|عن قرب|على الطبيعة/.test(t)))T=['وصل حديثاً','اطلبي عبر واتساب','عبايات المناسبات','الأسود الكلاسيكي','أولوية لعضوات المجتمع'];
  $('#tick').innerHTML=[...T,...T,...T,...T].map(t=>`<span>${esc(t)}</span>`).join('');
  const h=allR().find(r=>r.id===S.hero&&r.src)||RV()[0];
  const hv=$('#heroImg');
