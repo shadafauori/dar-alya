@@ -515,7 +515,7 @@ const P0=[{"id": "a33", "t": "عباية سوداء بطبعة زيتية وأس
 const VT=['عباية سوداء بكشكش على الواجهة','عباية سوداء بطبعة رمادية','عباية مفتوحة بنقشة بيزلي','عباية سوداء بتفاصيل منقّطة','عباية كحلية بأكمام مطرزة','عباية مخملية زيتية','عباية رمادية بأزرار لامعة','عباية بنفسجية بتطريز دانتيل','عباية سوداء بورود فضية','عباية بطبعة أغصان رمادية','عباية بيج بطبعة ناعمة','عباية سوداء بتطريز أغصان بيضاء','عباية شفافة بورود داكنة','عباية بنية بتطريز ورود','تفاصيل ورود مشغولة بالخرز','عباية سوداء بورود ملوّنة','عباية سوداء بورود زرقاء بارزة'];
 const vn=i=>'v'+String(i+1).padStart(2,'0');
 const R0=[0,2,5,4,10,11,13,1,3,7,8,12,15,6,9,14].map((i,k)=>({id:vn(i),t:VT[i],src:'vid/'+vn(i)+'.mp4',poster:'vid/'+vn(i)+'.jpg',hidden:false,order:k}));
-const S0={wa:'962780946565',insta:'https://www.instagram.com/daralya2026',community:'https://whatsapp.com/channel/0029VbDUPsn7DAX7e6BMvR1w',tick:['وصل حديثاً','اطلبي عبر واتساب','عبايات المناسبات','الأسود الكلاسيكي','أولوية لعضوات المجتمع'],hero:'v01',seeded:true};
+const S0={wa:'962780946565',insta:'https://www.instagram.com/daralya2026',community:'https://whatsapp.com/channel/0029VbDUPsn7DAX7e6BMvR1w',tick:['وصل حديثاً','اطلبي عبر واتساب','عبايات المناسبات','الأسود الكلاسيكي','أولوية لعضوات المجتمع'],hero:'v01',lin:10,seeded:true};
 const SIZES=[['52','132 سم','150 – 155 سم'],['54','137 سم','155 – 160 سم'],['56','142 سم','160 – 165 سم'],['58','147 سم','165 – 170 سم'],['60','152 سم','170 – 175 سم']];
 
 const $=s=>document.querySelector(s);
@@ -547,7 +547,9 @@ function galInit(){
  th.forEach((b,k)=>b.addEventListener('click',()=>go(k)));upd();
 }
 const normR=d=>({id:String(d.id),t:String(d.t||''),src:safeUrl(d.src),poster:safeUrl(d.poster),hidden:!!d.hidden,order:Number(d.order)||0});
-const normS=d=>({wa:String(d.wa||S0.wa).replace(/\D/g,''),insta:safeUrl(d.insta)||S0.insta,community:safeUrl(d.community),tick:Array.isArray(d.tick)?d.tick.map(String).filter(Boolean):S0.tick,hero:String(d.hero||S0.hero),seeded:!!d.seeded});
+const LP=()=>Number(S.lin)||10;
+const uP=it=>byId(it.id).p+(it.l?LP():0);
+const normS=d=>({lin:Math.max(0,Number(d.lin))||S0.lin,wa:String(d.wa||S0.wa).replace(/\D/g,''),insta:safeUrl(d.insta)||S0.insta,community:safeUrl(d.community),tick:Array.isArray(d.tick)?d.tick.map(String).filter(Boolean):S0.tick,hero:String(d.hero||S0.hero),seeded:!!d.seeded});
 
 let S={...S0},dbP=null,dbR=null;
 const byOrder=(a,b)=>a.order-b.order;
@@ -589,17 +591,18 @@ function setFilter(f){filter=f;chips();grid()}
 
 let sel={};
 function quick(id){
- const p=byId(id);if(!p)return;const av=avail(p);sel={id,s:av.length===1?av[0]:'',c:p.cl[0].n};
- $('#qvBody').innerHTML=`${gallery(p)}<div style="padding-top:20px"><small style="color:var(--soft)">${p.cs.map(c=>CATS[c]).join(' · ')}</small><h2>${esc(p.t)}</h2><p class="price" style="font-size:26px;margin:12px 0">${jd(p.p)}${p.soldOut?' <span class="tag sold" style="position:static;vertical-align:middle">نفذت الكمية</span>':''}</p><p style="color:var(--soft)">${esc(p.f)}</p><b>اللون</b><div class="opt" id="oc">${p.cl.map(c=>`<button data-c="${esc(c.n)}" aria-pressed="${c.n===sel.c}"><i style="display:inline-block;width:12px;height:12px;border-radius:50%;background:${c.h};margin-left:6px;vertical-align:-1px"></i>${esc(c.n)}</button>`).join('')}</div>${p.soldOut?`<p class="soldnote">هالعباية نفذت كميتها حالياً.</p><div style="display:flex;flex-wrap:wrap;gap:10px"><a class="btn solid" target="_blank" rel="noopener" href="https://wa.me/${S.wa}?text=${encodeURIComponent('مرحباً دار عليا، بدي أعرف إذا رح ترجع: '+p.t)}">اسألي عن توفرها <span class="ar">←</span></a>`:`<b>المقاس</b> <a href="#size" data-close style="font-size:14px">دليل المقاسات</a><div class="opt" id="os">${SIZES.map(s=>{const ok=avail(p).includes(s[0]);return `<button data-s="${s[0]}" aria-pressed="${sel.s===s[0]}"${ok?'':` disabled aria-label="مقاس ${s[0]} غير متوفر"`}>${s[0]}</button>`}).join('')}</div>${p.sz&&p.sz.length?`<p class="sznote">متوفرة حالياً بمقاس ${p.sz.join(' و ')} فقط</p>`:''}<p id="err" style="color:#8a2f2f;min-height:1.6em;margin:0"></p><div style="display:flex;flex-wrap:wrap;gap:10px"><button class="btn solid" id="addBtn">أضيفي للسلة <span class="ar">←</span></button>`}<button class="btn" data-w="${esc(p.id)}" id="qw">${wish.includes(p.id)?'في المفضلة ♥':'للمفضلة ♡'}</button></div></div>`;
+ const p=byId(id);if(!p)return;const av=avail(p);sel={id,s:av.length===1?av[0]:'',c:p.cl[0].n,l:''};
+ $('#qvBody').innerHTML=`${gallery(p)}<div style="padding-top:20px"><small style="color:var(--soft)">${p.cs.map(c=>CATS[c]).join(' · ')}</small><h2>${esc(p.t)}</h2><p class="price" style="font-size:26px;margin:12px 0">${jd(p.p)}${p.soldOut?' <span class="tag sold" style="position:static;vertical-align:middle">نفذت الكمية</span>':''}</p><p style="color:var(--soft)">${esc(p.f)}</p><b>اللون</b><div class="opt" id="oc">${p.cl.map(c=>`<button data-c="${esc(c.n)}" aria-pressed="${c.n===sel.c}"><i style="display:inline-block;width:12px;height:12px;border-radius:50%;background:${c.h};margin-left:6px;vertical-align:-1px"></i>${esc(c.n)}</button>`).join('')}</div>${p.soldOut?`<p class="soldnote">هالعباية نفذت كميتها حالياً.</p><div style="display:flex;flex-wrap:wrap;gap:10px"><a class="btn solid" target="_blank" rel="noopener" href="https://wa.me/${S.wa}?text=${encodeURIComponent('مرحباً دار عليا، بدي أعرف إذا رح ترجع: '+p.t)}">اسألي عن توفرها <span class="ar">←</span></a>`:`<b>المقاس</b> <a href="#size" data-close style="font-size:14px">دليل المقاسات</a><div class="opt" id="os">${SIZES.map(s=>{const ok=avail(p).includes(s[0]);return `<button data-s="${s[0]}" aria-pressed="${sel.s===s[0]}"${ok?'':` disabled aria-label="مقاس ${s[0]} غير متوفر"`}>${s[0]}</button>`}).join('')}</div>${p.sz&&p.sz.length?`<p class="sznote">متوفرة حالياً بمقاس ${p.sz.join(' و ')} فقط</p>`:''}<b>بطانة داخلية</b> <small style="color:var(--soft)">(اختياري، +${jd(LP())})</small><div class="opt" id="ol">${[['','بدون'],['أسود','أسود'],['كحلي','كحلي']].map(x=>`<button data-l="${x[0]}" aria-pressed="${sel.l===x[0]}">${x[1]}</button>`).join('')}</div><p id="err" style="color:#8a2f2f;min-height:1.6em;margin:0"></p><div style="display:flex;flex-wrap:wrap;gap:10px"><button class="btn solid" id="addBtn">أضيفي للسلة <span class="ar">←</span></button>`}<button class="btn" data-w="${esc(p.id)}" id="qw">${wish.includes(p.id)?'في المفضلة ♥':'للمفضلة ♡'}</button></div></div>`;
  $('#qv').showModal();galInit();
 }
 $('#qv').addEventListener('close',()=>$('#qvBody').querySelectorAll('video').forEach(v=>v.pause()));
 $('#qvBody').addEventListener('click',e=>{
  const b=e.target.closest('button');if(!b)return;
  if(b.dataset.c){sel.c=b.dataset.c;$('#oc').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b))}
+ if(b.dataset.l!==undefined){sel.l=b.dataset.l;$('#ol').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b))}
  if(b.dataset.s){sel.s=b.dataset.s;$('#err').textContent='';$('#os').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b))}
  if(b.id==='addBtn'){if(!sel.s){$('#err').textContent='اختاري المقاس أولاً';$('#os').animate?.([{transform:'translateX(0)'},{transform:'translateX(-8px)'},{transform:'translateX(8px)'},{transform:'translateX(0)'}],{duration:300});return}
-  cart=cartOK();const ex=cart.find(i=>i.id===sel.id&&i.s===sel.s&&i.c===sel.c);ex?ex.q++:cart.push({id:sel.id,s:sel.s,c:sel.c,q:1});save('da_cart3',cart);counts('#openCart');$('#qv').close();openDrawer('cart');toast('أُضيفت للسلة ✓')}
+  cart=cartOK();const ex=cart.find(i=>i.id===sel.id&&i.s===sel.s&&i.c===sel.c&&(i.l||'')===sel.l);ex?ex.q++:cart.push({id:sel.id,s:sel.s,c:sel.c,l:sel.l,q:1});save('da_cart3',cart);counts('#openCart');$('#qv').close();openDrawer('cart');toast('أُضيفت للسلة ✓')}
 });
 
 let mode='cart';
@@ -615,14 +618,14 @@ function drawer(){
  cart=cartOK();
  $('#dTitle').textContent='سلتك';
  if(!cart.length){Bd.innerHTML='<p class="empty">سلتك فاضية.</p>';F.innerHTML='<a class="btn solid" href="#new" data-closeall>تسوّقي الجديد</a>';return}
- Bd.innerHTML=cart.map((it,i)=>{const p=byId(it.id);return `<div class="li">${thumb(p)}<div><b>${esc(p.t)}</b><small>مقاس ${esc(it.s)} · ${esc(it.c)}</small><div class="qty"><button data-dec="${i}" aria-label="إنقاص">−</button><span>${it.q}</span><button data-inc="${i}" aria-label="زيادة">+</button></div></div><div style="text-align:left"><span class="price">${jd(p.p*it.q)}</span><br><button class="rm" data-rm="${i}">إزالة</button></div></div>`}).join('');
- const tot=cart.reduce((s,it)=>s+byId(it.id).p*it.q,0);
+ Bd.innerHTML=cart.map((it,i)=>{const p=byId(it.id);return `<div class="li">${thumb(p)}<div><b>${esc(p.t)}</b><small>مقاس ${esc(it.s)} · ${esc(it.c)}${it.l?' · بطانة '+esc(it.l):''}</small><div class="qty"><button data-dec="${i}" aria-label="إنقاص">−</button><span>${it.q}</span><button data-inc="${i}" aria-label="زيادة">+</button></div></div><div style="text-align:left"><span class="price">${jd(uP(it)*it.q)}</span><br><button class="rm" data-rm="${i}">إزالة</button></div></div>`}).join('');
+ const tot=cart.reduce((s,it)=>s+uP(it)*it.q,0);
  F.innerHTML=`<div class="tot"><span>المجموع</span><span>${jd(tot)}</span></div><small>التوصيل وطريقة الدفع نؤكدها معك على واتساب.</small><a class="btn solid" target="_blank" rel="noopener" href="https://wa.me/${S.wa}?text=${encodeURIComponent(msg())}">أرسلي الطلب عبر واتساب <span class="ar">←</span></a><button class="btn" id="cpy">انسخي نص الطلب</button>`;
 }
 function msg(){
  const C=cartOK();
- const L=C.map(it=>{const p=byId(it.id);return `• ${p.t} | مقاس ${it.s} | ${it.c} | العدد ${it.q} | ${jd(p.p*it.q)}`});
- return ['مرحباً دار عليا، أود طلب:',...L,'المجموع: '+jd(C.reduce((s,it)=>s+byId(it.id).p*it.q,0)),'الاسم:','المدينة والعنوان:'].join('\n');
+ const L=C.map(it=>{const p=byId(it.id);return `• ${p.t} | مقاس ${it.s} | ${it.c}${it.l?' | بطانة داخلية '+it.l+' (+'+jd(LP())+')':''} | العدد ${it.q} | ${jd(uP(it)*it.q)}`});
+ return ['مرحباً دار عليا، أود طلب:',...L,'المجموع: '+jd(C.reduce((s,it)=>s+uP(it)*it.q,0)),'الاسم:','المدينة والعنوان:'].join('\n');
 }
 let lastFocus=null;
 function openDrawer(m){mode=m;drawer();lastFocus=document.activeElement;const dr=$('#drawer');dr.inert=false;dr.classList.add('on');dr.setAttribute('aria-hidden','false');$('#scrim').classList.add('on');setTimeout(()=>$('#closeDrawer').focus(),60)}
