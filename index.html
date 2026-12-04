@@ -96,7 +96,7 @@ nav a:hover{background:var(--stone)}
 .lt .btn.solid::before{background:var(--bron)}
 .hfig{position:relative;height:100%;min-height:520px;align-self:stretch}
 .harch{position:absolute;bottom:0;left:50%;width:min(80%,450px);height:90%;transform:translateX(-50%);border-radius:999px 999px 0 0;overflow:hidden;outline:1px solid rgba(226,194,122,.55);outline-offset:10px;animation:rise 1.2s .2s var(--ease) both}
-.harch img,.harch video{width:100%;height:100%;object-fit:cover;display:block;scale:1.06;translate:0 var(--py,0px);animation:kb 16s ease-in-out infinite alternate}
+.harch img,.harch video{width:100%;height:100%;object-fit:cover;display:block;scale:1.06;animation:kb 16s ease-in-out infinite alternate}
 @keyframes kb{to{scale:1.16}}
 .hcap{position:absolute;bottom:26px;right:max(2%,8px);z-index:3;display:flex;align-items:center;gap:12px;background:rgba(245,240,232,.94);color:var(--blk);border:0;border-radius:40px;padding:8px 18px 8px 8px;text-align:right;animation:float 5s ease-in-out infinite;box-shadow:0 10px 30px rgba(0,0,0,.25)}
 .hcap img{width:44px;height:44px;border-radius:50%;object-fit:cover}
@@ -172,7 +172,7 @@ select{font:inherit;font-size:16px;min-height:44px;padding:0 16px;border-radius:
 
 /* big statement */
 .stmt{font:700 clamp(36px,6vw,86px)/1.35 "Aref Ruqaa",serif;max-width:16em}
-.stmt .o{color:transparent;-webkit-text-stroke:1.5px var(--gold)}
+.stmt .o{color:var(--gold)}
 .vals{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:clamp(40px,5vw,70px);border-top:1px solid #2f2b27;padding-top:30px}
 .vals h3{font-size:24px;color:var(--gold);margin-bottom:8px;font-weight:700}
 .vals p{margin:0;color:#cfc5b6;font-size:15px}
