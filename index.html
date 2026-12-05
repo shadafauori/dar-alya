@@ -46,11 +46,11 @@ svg{max-width:100%}
 .dark :focus-visible,header :focus-visible{outline-color:var(--gold)}
 
 /* ticker */
-.tick{background:var(--blk);color:var(--gold);overflow:hidden;white-space:nowrap;font:400 16px/1.4 "Aref Ruqaa",serif;padding:11px 0;direction:ltr}
+.tick{background:var(--blk);color:var(--gold);overflow:hidden;white-space:nowrap;font:400 16px/1.4 "Aref Ruqaa",serif;padding:11px 0;direction:rtl}
 .tick .tr{display:inline-flex;animation:run 28s linear infinite}
-.tick span{padding:0 22px;direction:rtl}
+.tick span{padding:0 22px}
 .tick span::after{content:"✦";margin-right:44px;font-size:10px;opacity:.7}
-@keyframes run{to{transform:translateX(-50%)}}
+@keyframes run{to{transform:translateX(50%)}}
 
 /* header */
 header{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--ivo) 88%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);transition:box-shadow .3s}
@@ -385,7 +385,7 @@ nav a{font:700 24px "Aref Ruqaa",serif;padding:10px 12px}
  <div class="wrap">
   <div class="sh rv">
    <div><h2>وصل حديثاً</h2><p>قطع جديدة كل أسبوع، وعضوات مجتمع واتساب يشاهدنها أولاً.</p></div>
-   <div class="arrows"><button id="nx" aria-label="التالي">→</button><button id="pv" aria-label="السابق">←</button></div>
+   <div class="arrows"><button id="pv" aria-label="السابق">→</button><button id="nx" aria-label="التالي">←</button></div>
   </div>
   <div class="rail" id="rail"></div>
  </div>
@@ -395,7 +395,7 @@ nav a{font:700 24px "Aref Ruqaa",serif;padding:10px 12px}
  <div class="wrap">
   <div class="reels-head rv">
    <div><h2>شوفيها بالحركة</h2><p>كل عباية بالفيديو، عشان تشوفي القماش والقصّة والتفاصيل كما هي.</p></div>
-   <div class="arrows"><button id="rnx" aria-label="التالي">→</button><button id="rpv" aria-label="السابق">←</button></div>
+   <div class="arrows"><button id="rpv" aria-label="السابق">→</button><button id="rnx" aria-label="التالي">←</button></div>
   </div>
   <div class="reels" id="reelRow"></div>
  </div>
